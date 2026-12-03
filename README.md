@@ -57,4 +57,4 @@ JSQNL v0.1 rebuilds the database in memory when a non-empty update log is presen
 
 ## License
 
-JSQNL is available under the [MIT License](LICENSE), including corporate and commercial use under its terms. Contact the maintainers for corporate deployment assistance, maintenance, or a separate agreement.
+JSQNL is available under the [MIT License](LICENSE), including corporate and commercial use under its terms.

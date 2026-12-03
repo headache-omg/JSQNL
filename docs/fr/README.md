@@ -103,6 +103,6 @@ let report = jsqnl::execute("users.jsqnl", "SELECT name FROM users;", |row| {
 println!("{}", report.rows_output);
 ```
 
-## Licence et demandes des entreprises
+## Licence
 
-JSQNL est distribué sous [licence MIT](../../LICENSE), qui s’applique aussi aux usages professionnels et commerciaux. Pour une aide au déploiement, de la maintenance ou un contrat distinct, contactez l’équipe de maintenance.
+JSQNL est distribué sous [licence MIT](../../LICENSE), qui s’applique aussi aux usages professionnels et commerciaux.

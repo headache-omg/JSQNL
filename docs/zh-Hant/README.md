@@ -103,6 +103,6 @@ let report = jsqnl::execute("users.jsqnl", "SELECT name FROM users;", |row| {
 println!("{}", report.rows_output);
 ```
 
-## 授權與企業洽詢
+## 授權
 
-JSQNL 採用 [MIT 授權](../../LICENSE)。企業及商業用途同樣適用該授權條款。如需企業導入、維護或個別合約，請聯絡維護者。
+JSQNL 採用 [MIT 授權](../../LICENSE)。企業及商業用途同樣適用該授權條款。
